@@ -2,7 +2,7 @@
 
 ## Installing
 ***
-To install, simply copy the (Color Picker Class File)[https://github.com/coman3/EloBuddy.Addons/blob/master/Tools/DynamicConfig/DynamicConfig.Example/Menu/Controls/ColorPicker.cs] into your project. Making sure to change the namespace and add all (Resources)[https://github.com/coman3/EloBuddy.Addons/tree/master/Tools/DynamicConfig/DynamicConfig.Example/Resources] that start with the "Color" prefix.
+To install, simply copy the [Color Picker Class File](https://github.com/coman3/EloBuddy.Addons/blob/master/Tools/DynamicConfig/DynamicConfig.Example/Menu/Controls/ColorPicker.cs) into your project. Making sure to change the namespace and add all [Resources](https://github.com/coman3/EloBuddy.Addons/tree/master/Tools/DynamicConfig/DynamicConfig.Example/Resources) that start with the "Color" prefix.
 
 ## Using
 ***
