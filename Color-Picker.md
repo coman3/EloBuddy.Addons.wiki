@@ -7,8 +7,7 @@ To install, simply copy the [Color Picker Class File](https://github.com/coman3/
 ## Using
 ***
 Simply follow the below code for a reference:
-`
-            menu = MainMenu.AddMenu("Color Picker Example", "ColorPickerExample", "Color Picker Example Menu");
+`menu = MainMenu.AddMenu("Color Picker Example", "ColorPickerExample", "Color Picker Example Menu");
 
             menu.AddGroupLabel("Color Picker Example Menu");
             menu.AddLabel("Auto Atack Range");
@@ -23,5 +22,4 @@ Simply follow the below code for a reference:
                         menu.Get<ColorPicker>("ColorPicker1").SetColor(System.Drawing.Color.Purple); // Set Colorpickers value
                         Core.DelayAction(() => { sender.CurrentValue = false; }, 125); //DelayAction for Tatical Feedback
                     }
-                };
-` 
+                };`
