@@ -7,7 +7,9 @@ To install, simply copy the [Color Picker Class File](https://github.com/coman3/
 ## Using
 ***
 Simply follow the below code for a reference:
-`menu = MainMenu.AddMenu("Color Picker Example", "ColorPickerExample", "Color Picker Example Menu");
+`Code
+
+            menu = MainMenu.AddMenu("Color Picker Example", "ColorPickerExample", "Color Picker Example Menu");
 
             menu.AddGroupLabel("Color Picker Example Menu");
             menu.AddLabel("Auto Atack Range");
